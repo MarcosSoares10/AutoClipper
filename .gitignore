@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Ambiente virtual
+.venv/
+venv/
+env/
+
+# Clipes e gravações geradas (conteúdo do usuário, não vai pro repo)
+clipes_gerados/
+_live/
+_seg/
+_src/
+*.part
+
+# Assets gerados em runtime (recriados automaticamente pela GUI)
+assets/icon.png
+assets/icon.ico
+
+# IDEs
+.vscode/
+.idea/
+*.suo
+*.user
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
